@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <!--
+      Tailwind via CDN. Same approach the wireframes use — keeps dependency
+      count to just React + Vite + React Router. Acceptable for the demo;
+      swap to a proper Tailwind build if shipping to production.
+    -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      // Class-based dark mode so we can flip it via JS (theme toggle).
+      tailwind.config = { darkMode: 'class' };
+    </script>
+    <script>
+      // Apply the stored / preferred theme BEFORE React mounts so there's
+      // no flash of the wrong theme on hard reload. Mirrors the behaviour
+      // of src/theme.js so both stay in sync.
+      (function () {
+        try {
+          var stored = localStorage.getItem('deskflow.theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = stored === 'dark' || (!stored && prefersDark);
+          if (isDark) document.documentElement.classList.add('dark');
+        } catch (_) { /* ignore — localStorage unavailable in some sandboxes */ }
+      })();
+    </script>
+    <title>DeskFlow</title>
+    <style>
+      body { font-family: 'Inter', system-ui, sans-serif; }
+    </style>
+  </head>
+  <body class="bg-slate-50 dark:bg-slate-900 min-h-screen antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

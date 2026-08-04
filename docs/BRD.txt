@@ -1,0 +1,62 @@
+IT Helpdesk Ticket System
+________________________________________
+Business Requirements Document (BRD)
+Project Title: DeskFlow — IT Helpdesk Ticket System
+1. Background
+TechCorp employees currently report IT issues over WhatsApp and email. There is no tracking, no SLA, and no visibility into resolution time. DeskFlow gives employees a self-service portal to raise tickets and gives the IT team a structured queue with priority and SLA enforcement.
+________________________________________
+2. Stakeholders
+Role	Name (fictional)
+Product Owner	Arun Pillai, IT Head
+Business Analyst	Meena Joshi
+End Users	Employees (Requestors), IT Agents, IT Admin
+________________________________________
+3. Functional Requirements
+Module 1 — User Management
+•	FR-01: Employee can self-register using employee ID, name, email, and mobile number & role – Employees , IT Admin, IT Agent
+•	FR-02: Login using email + OTP (mock OTP — any 4-digit number)
+•	FR-03: Employee can update their profile (name, mobile, email only ) 
+
+Module 2 — Ticket Creation
+•	FR-04: Employee can raise a ticket with: title, description, category (Hardware / Software / Network / Access), and priority (P1 / P2 / P3)
+•	FR-05: System auto-assigns a ticket number (e.g., TKT-0001)
+•	FR-06: Employee can attach a short text note as additional context (no file upload)
+•	FR-07: Employee can view all tickets they have raised and their current status
+•	FR-08: Employee can add a comment to their own open ticket
+Module 3 — Ticket Assignment
+•	FR-09: IT Admin can assign a ticket to any IT Agent
+•	FR-10: If unassigned for more than 30 minutes, system flags it on the admin dashboard
+•	FR-11: IT Agent can self-assign an unassigned ticket
+•	FR-12: IT Agent can reassign a ticket to another agent with a mandatory comment
+Module 4 — Ticket Resolution
+•	FR-13: IT Agent updates ticket status: Open → In Progress → Resolved
+•	FR-14: When marking Resolved, agent must enter a resolution note
+•	FR-15: Employee will be able to view when ticket is resolved
+•	FR-16: Employee can reopen a resolved ticket within 24 hours with a reason; after 24 hours the ticket is auto-closed
+•	FR-17: Only IT Admin/Employee can permanently delete a ticket
+Module 5 — SLA Tracking
+•	FR-18: SLA targets by priority: P1 = 2 hours, P2 = 4 hours, P3 = 8 hours
+•	FR-19: SLA clock starts when the ticket is created
+•	FR-20: If SLA is breached, the ticket is flagged as SLA Breached on the IT Admin dashboard
+•	FR-21: IT Admin can view a count of SLA-breached tickets by category and priority
+Module 6 — Reports & Dashboard
+•	FR-22: IT Admin dashboard shows: open tickets, in-progress, resolved today, SLA breached count
+•	FR-23: IT Agent sees only their assigned tickets grouped by status
+•	FR-24: IT Admin can generate a weekly summary report: total tickets, avg resolution time, breach count by category ( this can be in dashboard only.. no need of export to file)
+•	FR-25: Employee can see a read-only status tracker for their ticket ________________________________________
+4. Non-Functional Requirements
+•	NFR-01: Ticket list must load within 1 second
+•	NFR-02: Role-based access: Employee sees own tickets only; Agent sees assigned queue; Admin sees all
+•	NFR-03: SLA breach check runs every 5 minutes (a background job or on-demand calculation is acceptable)
+•	NFR-04: All ticket status changes must be audit-logged with timestamp and actor
+•	NFR-05: Ticket numbers must be unique and sequential
+________________________________________
+5. Out of Scope
+•	Email/SMS notifications
+•	File attachments
+•	Integration with Active Directory
+•	Chat with IT agent
+________________________________________
+6. Assumptions
+•	Priority is set by the employee at creation time (no auto-classification for the capstone)
+•	SLA breach is calculated based on creation timestamp, not business hours

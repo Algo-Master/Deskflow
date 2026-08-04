@@ -1,0 +1,68 @@
+Day wise plan:
+Day 1 — Requirements & Design
+Convert BRD to user stories (all 6 modules)
+Generate API 
+Generate UI flow
+Deliverable: User stories, business rules, API spec, HTML wireframes 
+Day 2 — Architecture & Security
+Design system architecture: 
+Generate architecture documentation
+Deliverable: Architecture doc with data flow diagram, role-access matrix, 
+security findings with fixes
+Day 3 — Development
+Generate API code 
+Generate UI code
+Generate test cases
+Build & run
+Deliverable: Working APIs  & UI with navigation
+Day 4 — Testing
+Generate test cases 
+Generate test data
+Deliverable: 25+ test cases, test data set
+Day 5 — DevOps + Documentation
+Generate Dockerfile 
+Generate project README
+Deliverable: Containerised app, README
+
+Generic Evaluation Rubric — ACF + Copilot Capstone Projects
+________________________________________
+Points to note: 
+________	Show all the artifacts – Code, documentation, prompts, chat history, session logs
+________	Have a dedicated workspace so that all chat history can be visualized
+________	Technology stack – Individual choice. Should be able to justify why the stack was used.
+________	Documentation format – Individual choice. 
+________	Total demo duration – Max 10 mins (Evaluator to ensure no interruption) 
+________	Evaluator Q & A – Max 5 mins
+
+The following sections come in Criteria, Max points for each and Items to deliver. Treat each line as a row of the table.
+
+Section A — ACF Usage (40 points)
+Criteria	Max Points	Items to deliver
+Agents/skills/Guardrails used across at least 4 of the 5 SDLC phases (Requirements, Design, Architecture, Development, Testing, DevOps)	20	Agent session log / history. Agents used as part of the project work
+Prompt quality 	10	Prompts with explanation
+Artifact chaining — output from an earlier phase visibly used as input to a later phase	10	Output artifact from each stage
+________________________________________
+
+
+Section B — Copilot Usage (20 points)
+Criteria	Max Points	Items to deliver
+Copilot used to extend or complete what ACF could not — adding validation logic, edge cases, or domain-specific detail	10	Code or document walkthrough showing the Copilot-added portion
+At least one deliberate comparison between ACF and Copilot output — where chose one over the other and can explain why	10	Verbal explanation during demo or a written note in README
+________________________________________
+
+
+
+Section C — Working Software (25 points)
+Criteria	Max Points	Items to deliver
+Core happy path works end-to-end — primary user action completes successfully	10	Live demo
+At least one business rule enforced correctly with an appropriate error response	10	Tested live 
+Data persists correctly across requests — no data loss on page reload or second call	5	Tested live
+________________________________________
+
+
+
+Section D — Quality & Process (15 points)
+Criteria	Max Points	How to Evaluate
+Code quality	5	Code walkthrough
+Test cases include both positive and negative scenarios — at least 3 negative cases with expected error messages documented	5	Test cases review
+README is clear enough for someone who wasn't on the team to run the app without asking for help	5	Deliver the document so that evaluator can try.

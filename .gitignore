@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# SQLite — the demo DB is generated on first run from schema.sql + seed.sql
+database/*.db
+database/*.db-journal
+database/*.db-wal
+database/*.db-shm
+
+# Env files (none used yet — placeholder for later phases)
+.env
+.env.local
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE caches (keep workspace settings, ignore local caches)
+.vscode/.history/
+.idea/
+
+.github

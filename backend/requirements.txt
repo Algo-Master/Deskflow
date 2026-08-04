@@ -1,0 +1,11 @@
+# DeskFlow backend dependencies — keep this list minimal.
+# Install with:  pip install -r requirements.txt
+#
+# Versions pinned to widely-available stable releases so the install works
+# reliably on restricted/proxied networks. Adjust if your internal PyPI
+# mirror only carries certain versions.
+
+fastapi==0.115.0
+uvicorn==0.30.6
+pyjwt==2.9.0
+email-validator==2.2.0

@@ -1,0 +1,15 @@
+# npm
+node_modules/
+npm-debug.log*
+
+# Vite build output
+dist/
+.vite/
+
+# Editor caches
+.vscode/.history/
+.idea/
+
+# OS noise
+.DS_Store
+Thumbs.db

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DeskFlow Wireframes — Index</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style> body { font-family: 'Inter', system-ui, sans-serif; } </style>
+</head>
+<body class="bg-slate-50 min-h-screen antialiased">
+  <header class="bg-white border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-6 py-8">
+      <div class="flex items-center gap-3 mb-2">
+        <div class="w-10 h-10 bg-blue-600 rounded-xl flex items-center justify-center">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+          </svg>
+        </div>
+        <h1 class="text-3xl font-bold text-slate-900">DeskFlow Wireframes</h1>
+      </div>
+      <p class="text-slate-600">IT Helpdesk Ticket System — HTML mockups for all routes and role-based views.</p>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-6 py-10 space-y-10">
+
+    <!-- Public -->
+    <section>
+      <h2 class="text-xs font-semibold text-slate-500 uppercase tracking-wider mb-4">Public (No Auth)</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <a href="register.html" class="block bg-white rounded-xl p-5 border border-slate-200 hover:border-blue-400 hover:shadow-md transition-all">
+          <h3 class="font-semibold text-slate-900 mb-1">Register</h3>
+          <p class="text-sm text-slate-500">/register</p>
+        </a>
+        <a href="login.html" class="block bg-white rounded-xl p-5 border border-slate-200 hover:border-blue-400 hover:shadow-md transition-all">
+          <h3 class="font-semibold text-slate-900 mb-1">Login</h3>
+          <p class="text-sm text-slate-500">/login — Email + OTP on one page</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- Employee -->
+    <section>
+      <h2 class="text-xs font-semibold text-slate-500 uppercase tracking-wider mb-4">Employee Role</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <a href="employee-tickets.html" class="block bg-white rounded-xl p-5 border border-slate-200 hover:border-blue-400 hover:shadow-md transition-all">
+          <h3 class="font-semibold text-slate-900 mb-1">My Tickets</h3>
+          <p class="text-sm text-slate-500">/tickets (landing)</p>
+        </a>
+        <a href="employee-create-ticket.html" class="block bg-white rounded-xl p-5 border border-slate-200 hover:border-blue-400 hover:shadow-md transition-all">
+          <h3 class="font-semibold text-slate-900 mb-1">Create Ticket</h3>
+          <p class="text-sm text-slate-500">/tickets/new</p>
+        </a>
+        <a href="employee-ticket-detail.html" class="block bg-white rounded-xl p-5 border border-slate-200 hover:border-blue-400 hover:shadow-md transition-all">
+          <h3 class="font-semibold text-slate-900 mb-1">Ticket Detail</h3>
+          <p class="text-sm text-slate-500">/tickets/:id (employee view)</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- IT Agent -->
+    <section>
+      <h2 class="text-xs font-semibold text-slate-500 uppercase tracking-wider mb-4">IT Agent Role</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <a href="agent-queue.html" class="block bg-white rounded-xl p-5 border border-slate-200 hover:border-blue-400 hover:shadow-md transition-all">
+          <h3 class="font-semibold text-slate-900 mb-1">My Queue</h3>
+          <p class="text-sm text-slate-500">/agent/queue (landing)</p>
+        </a>
+        <a href="agent-unassigned.html" class="block bg-white rounded-xl p-5 border border-slate-200 hover:border-blue-400 hover:shadow-md transition-all">
+          <h3 class="font-semibold text-slate-900 mb-1">Unassigned Pool</h3>
+          <p class="text-sm text-slate-500">/agent/unassigned</p>
+        </a>
+        <a href="agent-ticket-detail.html" class="block bg-white rounded-xl p-5 border border-slate-200 hover:border-blue-400 hover:shadow-md transition-all">
+          <h3 class="font-semibold text-slate-900 mb-1">Ticket Work View</h3>
+          <p class="text-sm text-slate-500">/tickets/:id (agent view)</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- IT Admin -->
+    <section>
+      <h2 class="text-xs font-semibold text-slate-500 uppercase tracking-wider mb-4">IT Admin Role</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <a href="admin-dashboard.html" class="block bg-white rounded-xl p-5 border border-slate-200 hover:border-blue-400 hover:shadow-md transition-all">
+          <h3 class="font-semibold text-slate-900 mb-1">Admin Dashboard</h3>
+          <p class="text-sm text-slate-500">/admin/dashboard (landing)</p>
+        </a>
+        <a href="admin-tickets.html" class="block bg-white rounded-xl p-5 border border-slate-200 hover:border-blue-400 hover:shadow-md transition-all">
+          <h3 class="font-semibold text-slate-900 mb-1">All Tickets</h3>
+          <p class="text-sm text-slate-500">/admin/tickets</p>
+        </a>
+        <a href="admin-ticket-detail.html" class="block bg-white rounded-xl p-5 border border-slate-200 hover:border-blue-400 hover:shadow-md transition-all">
+          <h3 class="font-semibold text-slate-900 mb-1">Ticket Detail (Admin)</h3>
+          <p class="text-sm text-slate-500">/tickets/:id (admin view)</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- Shared -->
+    <section>
+      <h2 class="text-xs font-semibold text-slate-500 uppercase tracking-wider mb-4">Shared</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <a href="profile.html" class="block bg-white rounded-xl p-5 border border-slate-200 hover:border-blue-400 hover:shadow-md transition-all">
+          <h3 class="font-semibold text-slate-900 mb-1">My Profile</h3>
+          <p class="text-sm text-slate-500">/profile (any authenticated role)</p>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="max-w-6xl mx-auto px-6 py-8 text-center text-sm text-slate-500">
+    DeskFlow Wireframes · Demo project · Built with Tailwind CSS
+  </footer>
+</body>
+</html>

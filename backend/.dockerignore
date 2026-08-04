@@ -1,0 +1,67 @@
+# Version control
+.git
+.gitignore
+.gitattributes
+
+# Python
+__pycache__
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info
+dist
+build
+*.egg
+.pytest_cache
+.coverage
+htmlcov
+
+# Virtual environments
+venv
+env
+ENV
+.venv
+
+# IDE and editors
+.idea
+.vscode
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+.pytest_cache
+.tox
+coverage.xml
+*.cover
+
+# Documentation
+*.md
+docs/
+
+# Database (will be created at runtime)
+database/*.db
+database/*.db-journal
+database/*.db-wal
+
+# Logs
+*.log
+logs/
+
+# Environment files (secrets should not be in image)
+.env
+.env.*
+!.env.example
+
+# Docker
+Dockerfile*
+docker-compose*
+.dockerignore
+
+# Misc
+*.bak
+*.tmp
+test_*.py
+seed_mock_data.py
